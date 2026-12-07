@@ -1,0 +1,20 @@
+{
+  "name": "dex_retargeting",
+  "package": "dex_retargeting",
+  "version": "1.0.0",
+  "title": "مكتبة dex_retargeting — مكتبة dex_retargeting للغة APL للغة APL",
+  "description": "مكتبة dex_retargeting للغة APL. كلمات عربية للغة APL تلف حزمة dex_retargeting.",
+  "entry": "dex_retargeting_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dex_retargeting"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dex_retargeting"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dex_retargeting"
+}
