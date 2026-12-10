@@ -3,7 +3,7 @@
  "package": "dex_retargeting",
  "version": "1.0.0",
  "title": "مكتبة dex_retargeting للغة APL",
- "description": "مكتبة dex_retargeting للغة APL. كلمات عربية للغة APL تلف حزمة dex_retargeting.",
+ "description": "إعادة توجيه أوضاع اليد لروبوت بارع بأسماء عربية: حساب الزوايا وتطبيقها.",
  "entry": "dex_retargeting_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
